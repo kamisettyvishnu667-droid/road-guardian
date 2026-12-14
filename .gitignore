@@ -1,0 +1,24 @@
+# Environment files (never commit real keys or credentials)
+.env
+.env.local
+.env.*.local
+
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Python / Backend (future phases)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
