@@ -9,11 +9,12 @@ dist/
 build/
 *.tsbuildinfo
 
-# Python / Backend (future phases)
+# Python / Backend
 __pycache__/
 *.py[cod]
 .venv/
 venv/
+.pytest_cache/
 *.db
 *.sqlite3
 
